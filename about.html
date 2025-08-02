@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>プロフィール - 個人ブログ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="text-2xl font-bold text-gray-800">
+                    <a href="/">My Blog</a>
+                </div>
+                <div class="flex space-x-4">
+                    <a href="/" class="text-gray-600 hover:text-blue-500">ホーム</a>
+                    <a href="/about.html" class="text-gray-600 hover:text-blue-500">プロフィール</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-8">
+        <div class="bg-white p-8 rounded-lg shadow-md max-w-3xl mx-auto">
+            <div class="flex flex-col items-center">
+                <!-- Profile Image -->
+                <img class="w-32 h-32 rounded-full mb-4" src="https://source.unsplash.com/150x150/?landscape" alt="プロフィール画像">
+                <h1 class="text-3xl font-bold text-gray-800">野田 龍之介 (Ryunosuke Noda)</h1>
+                <p class="text-gray-600 mt-2">Webデベロッパー</p>
+            </div>
+
+            <div class="mt-8 border-t border-gray-200 pt-8">
+                <h2 class="text-2xl font-bold text-gray-800 mb-4">自己紹介</h2>
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    ここに自己紹介文を記述します。ご自身の経歴、興味関心、このブログで発信したいことなどを自由に書いてください。
+                    訪問者があなたの人柄や専門性を理解できるような内容が理想的です。
+                </p>
+            </div>
+
+            <div class="mt-8">
+                <h2 class="text-2xl font-bold text-gray-800 mb-4">スキル</h2>
+                <div class="flex flex-wrap gap-4">
+                    <span class="bg-blue-100 text-blue-800 text-sm font-medium mr-2 px-2.5 py-0.5 rounded">HTML</span>
+                    <span class="bg-blue-100 text-blue-800 text-sm font-medium mr-2 px-2.5 py-0.5 rounded">CSS</span>
+                    <span class="bg-blue-100 text-blue-800 text-sm font-medium mr-2 px-2.5 py-0.5 rounded">JavaScript</span>
+                    <span class="bg-blue-100 text-blue-800 text-sm font-medium mr-2 px-2.5 py-0.5 rounded">Tailwind CSS</span>
+                    <span class="bg-blue-100 text-blue-800 text-sm font-medium mr-2 px-2.5 py-0.5 rounded">React</span>
+                    <span class="bg-blue-100 text-blue-800 text-sm font-medium mr-2 px-2.5 py-0.5 rounded">Next.js</span>
+                </div>
+            </div>
+
+            <div class="mt-8">
+                <h2 class="text-2xl font-bold text-gray-800 mb-4">SNS</h2>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-blue-500 hover:underline">GitHub</a>
+                    <a href="#" class="text-blue-500 hover:underline">Twitter</a>
+                    <a href="#" class="text-blue-500 hover:underline">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white mt-8 py-4">
+        <div class="container mx-auto px-6 text-center text-gray-600">
+            &copy; 2025 私のブログ. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
